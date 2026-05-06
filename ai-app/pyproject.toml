@@ -3,11 +3,11 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "test-ai-app"
+name = "ai-app"
 version = "0.1.0"
-description = "A modern Python AI/LLM application"
+description = "FastAPI gateway with LLM and RAG building blocks"
 authors = [
-    {name = "Your Name", email = "your.email@example.com"},
+    {name = "John Anthony", email = "anthonyjohn17@users.noreply.github.com"},
 ]
 readme = "README.md"
 requires-python = ">=3.9"
@@ -86,10 +86,10 @@ docs = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/test-ai-app"
-Repository = "https://github.com/yourusername/test-ai-app"
-Documentation = "https://yourusername.github.io/test-ai-app"
-"Bug Tracker" = "https://github.com/yourusername/test-ai-app/issues"
+Homepage = "https://github.com/anthonyjohn17/ai-app-scaffold/tree/main/ai-app"
+Repository = "https://github.com/anthonyjohn17/ai-app-scaffold"
+Documentation = "https://github.com/anthonyjohn17/ai-app-scaffold#readme"
+"Bug Tracker" = "https://github.com/anthonyjohn17/ai-app-scaffold/issues"
 
 [project.scripts]
 start = "apps.api.main:main"

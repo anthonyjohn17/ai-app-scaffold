@@ -113,7 +113,7 @@ name = "{self.project_name}"
 version = "0.1.0"
 description = "A modern Python AI/LLM application"
 authors = [
-    {{name = "Your Name", email = "your.email@example.com"}},
+    {{name = "John Anthony", email = "anthonyjohn17@users.noreply.github.com"}},
 ]
 readme = "README.md"
 requires-python = ">=3.9"
@@ -192,10 +192,10 @@ docs = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/{self.project_name}"
-Repository = "https://github.com/yourusername/{self.project_name}"
-Documentation = "https://yourusername.github.io/{self.project_name}"
-"Bug Tracker" = "https://github.com/yourusername/{self.project_name}/issues"
+Homepage = "https://github.com/anthonyjohn17/{self.project_name}"
+Repository = "https://github.com/anthonyjohn17/{self.project_name}"
+Documentation = "https://github.com/anthonyjohn17/{self.project_name}#readme"
+"Bug Tracker" = "https://github.com/anthonyjohn17/{self.project_name}/issues"
 
 [project.scripts]
 start = "apps.api.main:main"

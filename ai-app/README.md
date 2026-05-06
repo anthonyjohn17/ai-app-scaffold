@@ -1,125 +1,66 @@
-# test-ai-app
+# ai-app
 
-A modern Python AI/LLM application with RAG capabilities, built with FastAPI and comprehensive tooling.
+FastAPI API for LLM and RAG-style workflows. This directory is the installable Python project inside **[ai-app-scaffold](https://github.com/anthonyjohn17/ai-app-scaffold)** by [John Anthony](https://github.com/anthonyjohn17).
 
-## 🚀 Quick Start
+## Quick start
 
 ### Prerequisites
 
 - Python 3.9+
-- uv (for dependency management)
-- direnv (for environment isolation)
+- [uv](https://github.com/astral-sh/uv) (dependency management)
+- [direnv](https://direnv.net/) (optional environment isolation)
 
-### Installation
+### Setup
 
-1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd test-ai-app
-```
-
-2. Activate the environment:
-```bash
+git clone https://github.com/anthonyjohn17/ai-app-scaffold.git
+cd ai-app-scaffold/ai-app
 direnv allow
-```
-
-3. Install dependencies:
-```bash
 make setup
-```
-
-4. Start development server:
-```bash
 make dev
 ```
 
-## 🛠️ Development
+Open [http://localhost:8000/docs](http://localhost:8000/docs) for interactive API documentation.
 
-### Common Commands
-
-```bash
-# Start development environment
-make dev
-
-# Run tests
-make test
-
-# Format code
-make format
-
-# Type checking
-make typecheck
-
-# Run evaluations
-make eval
-
-# Security checks
-make security
-
-# Run all checks
-make all
-```
-
-### Project Structure
-
-```
-test-ai-app/
-├── apps/                   # Application services
-│   ├── api/               # FastAPI app (LLM gateway, RAG endpoints)
-│   └── workers/           # async jobs, cron, batch evals
-├── llm/                   # LLM components
-│   ├── prompts/           # system/user prompt contracts
-│   ├── tools/             # tool functions
-│   ├── graphs/            # LangGraph graphs
-│   └── models/            # LLM clients and selection
-├── rag/                   # RAG components
-│   ├── loaders/           # Document loaders
-│   ├── splitters/         # Text chunking
-│   ├── embeddings/        # Embedding models
-│   ├── retrievers/        # Retrieval methods
-│   └── evals/             # Evaluation metrics
-├── data/                  # Data storage
-│   ├── vector/            # Vector database files
-│   └── cache/             # HTTP/model caches
-└── tests/                 # Test suite
-```
-
-## 🧪 Testing
-
-- **Unit Tests**: `make test`
-- **Integration Tests**: `pytest tests/integration/`
-- **Evaluations**: `make eval`
-
-## 📚 Documentation
-
-- API Documentation: http://localhost:8000/docs
-- ReDoc: http://localhost:8000/redoc
-
-## 🔧 Configuration
-
-Environment variables are managed through `.env` files and direnv. See `.envrc` for configuration options.
-
-### Required Environment Variables
+## Development
 
 ```bash
-# LLM API Keys (set in .env file)
-OPENAI_API_KEY=your-openai-key
-ANTHROPIC_API_KEY=your-anthropic-key
-GOOGLE_API_KEY=your-google-key
+make dev         # API with hot reload
+make test        # pytest
+make format      # Ruff fix + format
+make typecheck   # Mypy
+make eval        # scripts/run_evals.py
+make security    # audit + bandit
+make all         # format, typecheck, test, security
 ```
 
-## 📦 Deployment
+## Layout
 
-This project is containerized and ready for deployment. See `docker/` directory for configuration.
+```text
+ai-app/
+├── apps/api/           # FastAPI app
+├── llm/                # Models, tools, prompts
+├── rag/                # Loaders, embeddings
+├── scripts/            # dev.sh, index_docs, run_evals
+├── tests/
+├── docker-compose.yml
+└── Dockerfile
+```
 
-## 🤝 Contributing
+## Configuration
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Run tests and linting: `make all`
-5. Submit a pull request
+Environment variables are loaded via `.env` and [`.envrc`](./.envrc). Set API keys for the providers you use.
 
-## 📄 License
+```bash
+OPENAI_API_KEY=...
+ANTHROPIC_API_KEY=...
+GOOGLE_API_KEY=...
+```
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+## Deployment
+
+Use `Dockerfile` and `docker-compose.yml` in this directory, or deploy the container image to your platform of choice.
+
+## License
+
+Released under the MIT License. See [`LICENSE`](https://github.com/anthonyjohn17/ai-app-scaffold/blob/main/LICENSE) in the repository root.

@@ -6,7 +6,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(
-    title="test-ai-app",
+    title="ai-app",
     description="A modern Python AI/LLM application with RAG capabilities",
     version="0.1.0",
     docs_url="/docs",
@@ -29,7 +29,7 @@ app.add_middleware(
 @app.get("/")
 async def root():
     """Root endpoint."""
-    return {"message": "Hello from test-ai-app!", "status": "running"}
+    return {"message": "Hello from ai-app!", "status": "running"}
 
 
 @app.get("/health")
@@ -37,7 +37,7 @@ async def health_check():
     """Health check endpoint."""
     return {
         "status": "healthy",
-        "service": "test-ai-app",
+        "service": "ai-app",
         "version": "0.1.0",
         "components": {
             "api": "healthy",

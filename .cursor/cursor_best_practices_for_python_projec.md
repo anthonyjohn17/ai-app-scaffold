@@ -291,11 +291,11 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "modern-python-project"
+name = "ai-app-scaffold"
 version = "0.1.0"
-description = "A modern Python project template with comprehensive tooling"
+description = "Portfolio scaffold: Python tooling template plus FastAPI AI/RAG app under ai-app/"
 authors = [
-    {name = "Your Name", email = "your.email@example.com"},
+    {name = "John Anthony", email = "anthonyjohn17@users.noreply.github.com"},
 ]
 readme = "README.md"
 requires-python = ">=3.9"
@@ -365,13 +365,13 @@ docs = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/modern-python-project"
-Repository = "https://github.com/yourusername/modern-python-project"
-Documentation = "https://yourusername.github.io/modern-python-project"
-"Bug Tracker" = "https://github.com/yourusername/modern-python-project/issues"
+Homepage = "https://github.com/anthonyjohn17/ai-app-scaffold"
+Repository = "https://github.com/anthonyjohn17/ai-app-scaffold"
+Documentation = "https://github.com/anthonyjohn17/ai-app-scaffold#readme"
+"Bug Tracker" = "https://github.com/anthonyjohn17/ai-app-scaffold/issues"
 
-[project.scripts]
-start = "src.modern_python_project.main:main"
+[tool.hatch.build.targets.wheel]
+packages = ["ai_app_scaffold"]
 
 [tool.ruff]
 target-version = "py39"
@@ -407,7 +407,7 @@ ignore = [
 "tests/**/*" = ["S101", "PLR2004"]
 
 [tool.ruff.isort]
-known-first-party = ["src.modern_python_project"]
+known-first-party = ["ai_app_scaffold"]
 
 [tool.mypy]
 python_version = "3.9"
@@ -498,7 +498,7 @@ extend-exclude = '''
 profile = "black"
 multi_line_output = 3
 line_length = 88
-known_first_party = ["src.modern_python_project"]
+known_first_party = ["ai_app_scaffold"]
 
 [tool.bandit]
 exclude_dirs = ["tests", "test_*"]
@@ -960,7 +960,7 @@ name = "{self.project_name}"
 version = "0.1.0"
 description = "A modern Python {self.project_type} project"
 authors = [
-    {{name = "Your Name", email = "your.email@example.com"}},
+    {{name = "John Anthony", email = "anthonyjohn17@users.noreply.github.com"}},
 ]
 readme = "README.md"
 requires-python = ">=3.9"
@@ -3042,7 +3042,7 @@ name = "{self.project_name}"
 version = "0.1.0"
 description = "A modern Python AI/LLM application"
 authors = [
-    {{name = "Your Name", email = "your.email@example.com"}},
+    {{name = "John Anthony", email = "anthonyjohn17@users.noreply.github.com"}},
 ]
 readme = "README.md"
 requires-python = ">=3.9"
@@ -3121,10 +3121,10 @@ docs = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/{self.project_name}"
-Repository = "https://github.com/yourusername/{self.project_name}"
-Documentation = "https://yourusername.github.io/{self.project_name}"
-"Bug Tracker" = "https://github.com/yourusername/{self.project_name}/issues"
+Homepage = "https://github.com/anthonyjohn17/{self.project_name}"
+Repository = "https://github.com/anthonyjohn17/{self.project_name}"
+Documentation = "https://github.com/anthonyjohn17/{self.project_name}#readme"
+"Bug Tracker" = "https://github.com/anthonyjohn17/{self.project_name}/issues"
 
 [project.scripts]
 start = "apps.api.main:main"
@@ -4414,7 +4414,7 @@ I've successfully installed and configured your modern Python development stack.
 I've created a comprehensive AI/LLM project template with the structure you requested:
 
 ```
-test-ai-app/
+ai-app/
 ├── apps/
 │   ├── api/          # FastAPI app (LLM gateway, RAG endpoints)
 │   └── workers/      # async jobs, cron, batch evals
@@ -4511,7 +4511,7 @@ This foundation provides you with:
 You now have a future-proof Python development environment that scales from simple scripts to complex AI/LLM applications! 🎯
 
 ```plaintext
-test-ai-app/
+ai-app/
 ├── apps/
 │   ├── api/          # FastAPI app (LLM gateway, RAG endpoints)
 │   └── workers/      # async jobs, cron, batch evals
